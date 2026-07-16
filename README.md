@@ -67,15 +67,22 @@ My work includes qualitative user research, journey mapping, information archite
 
 <div align="center">
 
-🟢 <kbd>Interaction Design</kbd> &nbsp; 🌸 <kbd>UX/UI Design</kbd> &nbsp; 🌺 <kbd>Design Research</kbd>
-
-🟢 <kbd>Information Architecture</kbd> &nbsp; 🌸 <kbd>Journey Mapping</kbd> &nbsp; 🌺 <kbd>Usability Testing</kbd>
+![Interaction Design](https://img.shields.io/badge/Interaction_Design-C2DC80?style=flat-square&labelColor=C2DC80&color=C2DC80)
+![UX/UI Design](https://img.shields.io/badge/UX%2FUI_Design-EA9CAF?style=flat-square&labelColor=EA9CAF&color=EA9CAF)
+![Design Research](https://img.shields.io/badge/Design_Research-D56989?style=flat-square&labelColor=D56989&color=D56989)
+![Information Architecture](https://img.shields.io/badge/Information_Architecture-C2DC80?style=flat-square&labelColor=C2DC80&color=C2DC80)
+![Journey Mapping](https://img.shields.io/badge/Journey_Mapping-EA9CAF?style=flat-square&labelColor=EA9CAF&color=EA9CAF)
+![Usability Testing](https://img.shields.io/badge/Usability_Testing-D56989?style=flat-square&labelColor=D56989&color=D56989)
 
 <br/>
 
-🎨 <kbd>Figma</kbd> &nbsp; ✏️ <kbd>Sketch</kbd> &nbsp; ✦ <kbd>Framer</kbd> &nbsp; 🛠️ <kbd>Xcode</kbd>
-
-🌐 <kbd>HTML5</kbd> &nbsp; 🎀 <kbd>CSS3</kbd> &nbsp; 🐍 <kbd>Python</kbd>
+![Figma](https://img.shields.io/badge/Figma-EA9CAF?style=for-the-badge&logo=figma&logoColor=4A3440)
+![Sketch](https://img.shields.io/badge/Sketch-C2DC80?style=for-the-badge&logo=sketch&logoColor=4A3440)
+![Framer](https://img.shields.io/badge/Framer-D56989?style=for-the-badge&logo=framer&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-EA9CAF?style=for-the-badge&logo=xcode&logoColor=4A3440)
+![HTML5](https://img.shields.io/badge/HTML5-C2DC80?style=for-the-badge&logo=html5&logoColor=4A3440)
+![CSS3](https://img.shields.io/badge/CSS3-EA9CAF?style=for-the-badge&logo=css3&logoColor=4A3440)
+![Python](https://img.shields.io/badge/Python-D56989?style=for-the-badge&logo=python&logoColor=white)
 
 </div>
 
