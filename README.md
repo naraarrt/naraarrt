@@ -99,9 +99,4 @@ My work includes qualitative user research, journey mapping, information archite
 
 ### Thanks for visiting! ✨
 
-![Palette](https://img.shields.io/badge/Sorbet_Stem-C2DC80?style=for-the-badge)
-![Palette](https://img.shields.io/badge/Petal_Glaze-EA9CAF?style=for-the-badge)
-![Palette](https://img.shields.io/badge/Dusty_Orchid-D56989?style=for-the-badge)
-![Palette](https://img.shields.io/badge/Powdered_Lilac_Grey-F3EEF1?style=for-the-badge)
-
 </div>
