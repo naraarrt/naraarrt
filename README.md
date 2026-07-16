@@ -8,7 +8,7 @@
 <tr>
 <td width="30%" align="center" valign="top">
 
-<img width="230" alt="Taynara Vieira" src="https://github.com/user-attachments/assets/d0a73755-b78e-4bb5-a98e-8ccab635e024" />
+<img width="230" alt="Taynara Vieira" src="https://github.com/user-attachments/assets/6c5e9f40-68bd-4380-84e9-e37d86a155fb" />
 
 ### Taynara Vieira
 
